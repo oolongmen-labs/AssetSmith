@@ -1,0 +1,10 @@
+.gradle/
+# 只放行产物（build/libs/*.jar），编译中间件、sources 仍忽略
+build/**
+!build/libs/
+build/libs/*
+!build/libs/*.jar
+build/libs/*-sources.jar
+build/libs/*-javadoc.jar
+run/
+*.log

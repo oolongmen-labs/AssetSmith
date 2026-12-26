@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "assetsmith",
+  "version": "${version}",
+  "name": "AssetSmith",
+  "description": "资源铁匠（AssetSmith）：启动时拉取远端资源清单，玩家按按钮一键补齐缺失或已变更的资源文件（资源包、配置、模组）。仅客户端安装，对比用 SHA-1，不覆盖已一致的文件。",
+  "authors": ["oolongmen"],
+  "contact": {
+    "homepage": "https://github.com/oolongmen-labs/AssetSmith",
+    "sources": "https://github.com/oolongmen-labs/AssetSmith",
+    "issues": "https://github.com/oolongmen-labs/AssetSmith/issues"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "net.oolongmen.assetsmith.Assetsmith"
+    ],
+    "modmenu": [
+      "net.oolongmen.assetsmith.integration.ModMenuIntegration"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "fabric-api": "*",
+    "minecraft": "1.20.1"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}
